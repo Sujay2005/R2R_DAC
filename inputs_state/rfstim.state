@@ -1,0 +1,6 @@
+(
+ (nil name "1" fundName "" freqVar "1/(40u-0)" freq "25.0000000000000036379788070917K" signal "Moderate" srcId "V3" maxHarms "3" freqIndex "freq" oversample "1")
+ (nil name "4" fundName "" freqVar "1/(20u-0)" freq "50.0000000000000072759576141834K" signal "Moderate" srcId "V2" maxHarms "3" freqIndex "freq" oversample "1")
+ (nil name "3" fundName "" freqVar "1/(10u-0)" freq "100.000000000000014551915228367K" signal "Moderate" srcId "V1" maxHarms "3" freqIndex "freq" oversample "1")
+ (nil name "2" fundName "" freqVar "1/(60u-0)" freq "16.6666666666666678793262690306K" signal "Moderate" srcId "V4" maxHarms "3" freqIndex "freq" oversample "1")
+)
